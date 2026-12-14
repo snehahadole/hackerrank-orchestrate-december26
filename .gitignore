@@ -1,0 +1,16 @@
+# Submission artifacts and development traces are prepared locally for upload.
+/output.csv
+/code.zip
+/chat_transcript.zip
+/agent-trace.zip
+/agent-trace/
+/log.txt
+/submission-stage/
+/submission-check/
+/github-export/
+/code/traces/
+/code/peer_report.html
+/code/__pycache__/
+/code/evaluation/__pycache__/
+__pycache__/
+*.py[cod]
